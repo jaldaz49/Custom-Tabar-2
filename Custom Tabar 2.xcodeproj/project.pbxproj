@@ -14,6 +14,7 @@
 		951FF9292781306300555641 /* Custom_Tabar_2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951FF9282781306300555641 /* Custom_Tabar_2Tests.swift */; };
 		951FF9332781306400555641 /* Custom_Tabar_2UITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951FF9322781306400555641 /* Custom_Tabar_2UITests.swift */; };
 		951FF9352781306400555641 /* Custom_Tabar_2UITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951FF9342781306400555641 /* Custom_Tabar_2UITestsLaunchTests.swift */; };
+		951FF9562781475700555641 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 951FF9582781475700555641 /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +45,8 @@
 		951FF92E2781306400555641 /* Custom Tabar 2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Custom Tabar 2UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		951FF9322781306400555641 /* Custom_Tabar_2UITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Custom_Tabar_2UITests.swift; sourceTree = "<group>"; };
 		951FF9342781306400555641 /* Custom_Tabar_2UITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Custom_Tabar_2UITestsLaunchTests.swift; sourceTree = "<group>"; };
+		951FF9572781475700555641 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		951FF9592781490F00555641 /* es-419 */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es-419"; path = "es-419.lproj/Localizable.strings"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -96,6 +99,7 @@
 			children = (
 				951FF9172781306000555641 /* Custom_Tabar_2App.swift */,
 				951FF9192781306000555641 /* ContentView.swift */,
+				951FF9582781475700555641 /* Localizable.strings */,
 				951FF91B2781306300555641 /* Assets.xcassets */,
 				951FF91D2781306300555641 /* Preview Content */,
 			);
@@ -212,7 +216,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
-				Base,
+				"es-419",
 			);
 			mainGroup = 951FF90B2781306000555641;
 			productRefGroup = 951FF9152781306000555641 /* Products */;
@@ -232,6 +236,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				951FF91F2781306300555641 /* Preview Assets.xcassets in Resources */,
+				951FF9562781475700555641 /* Localizable.strings in Resources */,
 				951FF91C2781306300555641 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -293,6 +298,18 @@
 			targetProxy = 951FF92F2781306400555641 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		951FF9582781475700555641 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				951FF9572781475700555641 /* en */,
+				951FF9592781490F00555641 /* es-419 */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		951FF9362781306400555641 /* Debug */ = {

@@ -1,0 +1,18 @@
+/* 
+  Localizable.strings
+  Custom Tabar 2
+
+  Created by José Benito Aldazabal on 1/01/22.
+  
+*/
+
+"Vista 1" = "This is Vista 1";
+"Otro texto" = "Other text";
+"Vista 2" = "This Vista 2";
+"Esta es la vista 3" = "This is vista 3";
+"Esta es la vista 4" = "This is vista 4";
+
+"Home" = "Home";
+"Personal" = "Personal";
+"Bell" = "Bell";
+"Tv" = "Tv";
